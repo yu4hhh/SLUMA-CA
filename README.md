@@ -3,12 +3,14 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 [![Release](https://img.shields.io/badge/Release-Preprint%20Core-C46D53.svg)](#repository-structure)
+[![medRxiv](https://img.shields.io/badge/medRxiv-10.64898%2F2026.12.31.26371212-B31B1B.svg)](https://doi.org/10.64898/2026.12.31.26371212)
 
 Official core repository accompanying the manuscript:
 
 > **System One Foundation Model for Multimodal Ultrasound Liver Understanding**  
 > Yusi Huang<sup>1†</sup>, Shuyi Zhang<sup>1†</sup>, Han Liu<sup>2,3†</sup>, Liyun Xue<sup>2</sup>, Dong Jiang<sup>4</sup>, Jinghao Yang<sup>2</sup>, Yuli Zhu<sup>5</sup>, Hongcheng Guo<sup>1\*</sup>, Hong Ding<sup>2,6\*</sup>  
 > <sup>1</sup>School of Data Science, Fudan University · <sup>2</sup>Department of Ultrasound, Huashan Hospital, Fudan University · <sup>3</sup>Shanghai Institute of Medical Imaging · <sup>4</sup>Eastern Hepatobiliary Surgery Hospital, Naval Medical University · <sup>5</sup>Zhongshan Hospital, Fudan University · <sup>6</sup>National Clinical Research Center for Aging and Medicine, Huashan Hospital, Fudan University  
+> medRxiv 2026.12.31.26371212 · https://doi.org/10.64898/2026.12.31.26371212  
 > <sup>†</sup>Equal contribution · <sup>\*</sup>Corresponding authors: `guohc@fudan.edu.cn`, `ding_hong@fudan.edu.cn`
 
 <p align="center">
@@ -121,8 +123,11 @@ If you find SLUMA-CA useful in your research, please cite:
 @article{huang2026slumaca,
   title   = {System One Foundation Model for Multimodal Ultrasound Liver Understanding},
   author  = {Huang, Yusi and Zhang, Shuyi and Liu, Han and Xue, Liyun and Jiang, Dong and Yang, Jinghao and Zhu, Yuli and Guo, Hongcheng and Ding, Hong},
-  journal = {Manuscript},
-  year    = {2026}
+  journal = {medRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.31.26371212},
+  url     = {https://doi.org/10.64898/2026.12.31.26371212},
+  note    = {Preprint}
 }
 ```
 
