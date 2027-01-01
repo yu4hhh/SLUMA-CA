@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+title: "SLUMA-CA: System One Foundation Model for Multimodal Ultrasound Liver Understanding"
+message: "If you find SLUMA-CA useful in your research, please cite the accompanying medRxiv preprint."
+type: software
+authors:
+  - family-names: Huang
+    given-names: Yusi
+  - family-names: Zhang
+    given-names: Shuyi
+  - family-names: Liu
+    given-names: Han
+  - family-names: Xue
+    given-names: Liyun
+  - family-names: Jiang
+    given-names: Dong
+  - family-names: Yang
+    given-names: Jinghao
+  - family-names: Zhu
+    given-names: Yuli
+  - family-names: Guo
+    given-names: Hongcheng
+  - family-names: Ding
+    given-names: Hong
+repository-code: "https://github.com/yu4hhh/SLUMA-CA"
+url: "https://doi.org/10.64898/2026.12.31.26371212"
+license: MIT
+preferred-citation:
+  type: article
+  title: "System One Foundation Model for Multimodal Ultrasound Liver Understanding"
+  authors:
+    - family-names: Huang
+      given-names: Yusi
+    - family-names: Zhang
+      given-names: Shuyi
+    - family-names: Liu
+      given-names: Han
+    - family-names: Xue
+      given-names: Liyun
+    - family-names: Jiang
+      given-names: Dong
+    - family-names: Yang
+      given-names: Jinghao
+    - family-names: Zhu
+      given-names: Yuli
+    - family-names: Guo
+      given-names: Hongcheng
+    - family-names: Ding
+      given-names: Hong
+  journal: "medRxiv"
+  year: 2026
+  month: 12
+  doi: "10.64898/2026.12.31.26371212"
+  url: "https://doi.org/10.64898/2026.12.31.26371212"

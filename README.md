@@ -121,13 +121,15 @@ If you find SLUMA-CA useful in your research, please cite:
 
 ```bibtex
 @article{huang2026slumaca,
-  title   = {System One Foundation Model for Multimodal Ultrasound Liver Understanding},
-  author  = {Huang, Yusi and Zhang, Shuyi and Liu, Han and Xue, Liyun and Jiang, Dong and Yang, Jinghao and Zhu, Yuli and Guo, Hongcheng and Ding, Hong},
-  journal = {medRxiv},
-  year    = {2026},
-  doi     = {10.64898/2026.12.31.26371212},
-  url     = {https://doi.org/10.64898/2026.12.31.26371212},
-  note    = {Preprint}
+  title        = {System One Foundation Model for Multimodal Ultrasound Liver Understanding},
+  author       = {Huang, Yusi and Zhang, Shuyi and Liu, Han and Xue, Liyun and Jiang, Dong and Yang, Jinghao and Zhu, Yuli and Guo, Hongcheng and Ding, Hong},
+  journal      = {medRxiv},
+  elocation-id = {2026.12.31.26371212},
+  year         = {2026},
+  month        = {dec},
+  doi          = {10.64898/2026.12.31.26371212},
+  url          = {https://doi.org/10.64898/2026.12.31.26371212},
+  note         = {Preprint}
 }
 ```
 
